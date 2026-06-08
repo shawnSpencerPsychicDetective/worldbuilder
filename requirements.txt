@@ -1,0 +1,4 @@
+openai
+typing
+python-dotenv
+ollama
